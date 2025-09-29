@@ -2,137 +2,133 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>HW5 – About | Oluwafunso Olugbemi</title>
+  <title>HW6 – About | Oluwafunso Olugbemi</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <!-- Copy the SAME style from index.html for consistent design -->
-  <style>
-    html { scroll-behavior: smooth; }
-    body { font-family: Arial, sans-serif; margin: 0; }
-    table.layout { width: 100%; border-collapse: collapse; }
-    table.layout td, table.layout th { border: none; vertical-align: top; }
-    .header { padding: 20px; background: #deeaf6; text-align: center; }
-    .header h1 { margin: 0 0 6px; }
-    .muted { color: #555; font-size: 0.95rem; }
-    .nav { width: 220px; background: #fce4d6; padding: 16px; }
-    .nav a { display: block; margin: 8px 0; text-decoration: none; color: #222; font-weight: 600; }
-    .nav a:hover { text-decoration: underline; }
-    .content { padding: 18px; max-width: 1000px; }
-    section { margin: 0 0 28px; padding-bottom: 8px; border-bottom: 1px solid #eee; }
-    section h2, section h3, section h4, section h5, section h6 { margin-top: 0; }
-    .back { display: inline-block; margin-top: 8px; }
-    figure { margin: 0; }
-    img { max-width: 100%; height: auto; }
-    table.data { border-collapse: collapse; margin-top: 10px; }
-    table.data th, table.data td { border: 1px solid #bbb; padding: 8px 10px; }
-    table.data th { background: #d9e1f2; text-align: left; }
-  </style>
+  <!--  Link to shared HW6 stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <a id="top"></a>
-  <table class="layout">
+
+  <!-- ===== GLOBAL LAYOUT TABLE  ===== -->
+  <table class="global-table">
     <tr>
-      <td colspan="2" class="header">
-        <h1>Oluwafunso Olugbemi</h1>
-        <div class="muted">
-          <i>Computer Science student and aspiring software engineer</i> —
-          <b>GPA:</b> 3.86 | <b>University:</b> UTSA
-        </div>
+      <td colspan="2">
+        <!-- HEADER -->
+        <header class="site-header">
+          <h1 class="site-title">Oluwafunso Olugbemi</h1>
+          <div class="muted">
+            <i>Computer Science student and aspiring software engineer</i> —
+            <b>GPA:</b> 3.86 | <b>University:</b> UTSA
+          </div>
+        </header>
+
+        <!-- TOP NAVIGATION  -->
+        <nav class="site-nav-wrap">
+          <div class="site-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </nav>
       </td>
     </tr>
 
     <tr>
-      <!-- NAV (same across pages) -->
-      <td class="nav">
-        <strong>Navigation</strong>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+      <td colspan="2">
+        <!-- PAGE CONTENT -->
+        <main class="page-content">
+          <!-- School -->
+          <section id="school">
+            <h3>School Information</h3>
+            <p>
+              I am pursuing a <b>Bachelor of Science in Computer Science</b> at the
+              <i>University of Texas at San Antonio</i>, graduating in May 2026.
+              Favorite courses: Data Structures &amp; Algorithms, Cybersecurity, Cloud Computing.
+            </p>
+
+            <h4>Semester Priorities</h4>
+            <ol>
+              <li>Excel in core CS courses</li>
+              <li>Build and document portfolio projects</li>
+              <li>Practice interviews and apply to roles</li>
+              <li>Contribute to tech communities and events</li>
+            </ol>
+
+            <h4>Course Topics</h4>
+            <ul>
+              <li>Data Structures &amp; Algorithms
+                <ul>
+                  <li>Time &amp; Space Complexity</li>
+                  <li>Graphs, Trees, Heaps</li>
+                </ul>
+              </li>
+              <li>Cybersecurity
+                <ul>
+                  <li>Threat Modeling</li>
+                  <li>Secure Coding Practices</li>
+                </ul>
+              </li>
+              <li>Cloud Computing
+                <ul>
+                  <li>Scalability &amp; Elasticity</li>
+                  <li>Containers &amp; Orchestration</li>
+                </ul>
+              </li>
+            </ul>
+
+            <h4>Sample Weekly Schedule</h4>
+            <table class="table">
+              <thead>
+                <tr><th>Day</th><th>Course</th><th>Time</th><th>Room</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Mon</td><td>Data Structures</td><td>10:00–11:15</td><td>CS 210</td></tr>
+                <tr><td>Tue</td><td>Operating Systems</td><td>12:30–1:45</td><td>CS 305</td></tr>
+                <tr><td>Wed</td><td>Cybersecurity</td><td>2:00–3:15</td><td>CS 220</td></tr>
+              </tbody>
+            </table>
+
+            <a class="back" href="#top">Back to Top ↑</a>
+          </section>
+
+          <!-- Hobbies -->
+          <section id="hobbies">
+            <h4>Hobbies, Movies, and Interests</h4>
+            <p>
+              I enjoy documentaries, fashion as creative expression, cooking, and tracking emerging tech trends.
+            </p>
+            <ul>
+              <li>Documentaries &amp; learning</li>
+              <li>Fashion &amp; creative expression</li>
+              <li>Cooking</li>
+              <li>Emerging tech trends</li>
+            </ul>
+            <a class="back" href="#top">Back to Top ↑</a>
+          </section>
+
+          <!-- Work -->
+          <section id="work">
+            <h5>Work and Dream Role</h5>
+            <p>
+              Dream roles at <b>SpaceX</b> or <b>Apple</b>, building products that push engineering boundaries.
+            </p>
+            <figure>
+              <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"
+                   alt="External Apple logo (from Wikimedia)" width="120">
+              <figcaption class="muted">External image from Wikimedia Commons.</figcaption>
+            </figure>
+            <a class="back" href="#top">Back to Top ↑</a>
+          </section>
+        </main>
       </td>
+    </tr>
 
-      <!-- CONTENT -->
-      <td class="content">
-        <!-- School -->
-        <section id="school">
-          <h3>School Information</h3>
-          <p>
-            I am pursuing a <b>Bachelor of Science in Computer Science</b> at the
-            <i>University of Texas at San Antonio</i>, graduating in May 2026.
-            Favorite courses: Data Structures &amp; Algorithms, Cybersecurity, Cloud Computing.
-          </p>
-
-          <h4>Semester Priorities</h4>
-          <ol>
-            <li>Excel in core CS courses</li>
-            <li>Build and document portfolio projects</li>
-            <li>Practice interviews and apply to roles</li>
-            <li>Contribute to tech communities and events</li>
-          </ol>
-
-          <h4>Course Topics</h4>
-          <ul>
-            <li>Data Structures &amp; Algorithms
-              <ul>
-                <li>Time &amp; Space Complexity</li>
-                <li>Graphs, Trees, Heaps</li>
-              </ul>
-            </li>
-            <li>Cybersecurity
-              <ul>
-                <li>Threat Modeling</li>
-                <li>Secure Coding Practices</li>
-              </ul>
-            </li>
-            <li>Cloud Computing
-              <ul>
-                <li>Scalability &amp; Elasticity</li>
-                <li>Containers &amp; Orchestration</li>
-              </ul>
-            </li>
-          </ul>
-
-          <h4>Sample Weekly Schedule</h4>
-          <table class="data">
-            <thead>
-              <tr><th>Day</th><th>Course</th><th>Time</th><th>Room</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Mon</td><td>Data Structures</td><td>10:00–11:15</td><td>CS 210</td></tr>
-              <tr><td>Tue</td><td>Operating Systems</td><td>12:30–1:45</td><td>CS 305</td></tr>
-              <tr><td>Wed</td><td>Cybersecurity</td><td>2:00–3:15</td><td>CS 220</td></tr>
-            </tbody>
-          </table>
-
-          <a class="back" href="#top">Back to Top ↑</a>
-        </section>
-
-        <!-- Hobbies -->
-        <section id="hobbies">
-          <h4>Hobbies, Movies, and Interests</h4>
-          <p>
-            I enjoy documentaries, fashion as creative expression, cooking, and tracking emerging tech trends.
-          </p>
-          <ul>
-            <li>Documentaries &amp; learning</li>
-            <li>Fashion &amp; creative expression</li>
-            <li>Cooking</li>
-            <li>Emerging tech trends</li>
-          </ul>
-          <a class="back" href="#top">Back to Top ↑</a>
-        </section>
-
-        <!-- Work -->
-        <section id="work">
-          <h5>Work and Dream Role</h5>
-          <p>
-            Dream roles at <b>SpaceX</b> or <b>Apple</b>, building products that push engineering boundaries.
-          </p>
-          <figure>
-            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"
-                 alt="External Apple logo (from Wikimedia)" width="120">
-            <figcaption class="muted">External image from Wikimedia Commons.</figcaption>
-          </figure>
-          <a class="back" href="#top">Back to Top ↑</a>
-        </section>
+    <tr>
+      <td colspan="2">
+        <footer class="site-footer">
+          &copy; 2025 Oluwafunso Olugbemi. All rights reserved.
+        </footer>
       </td>
     </tr>
   </table>

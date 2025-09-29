@@ -2,64 +2,66 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>HW5 - Contact | Oluwafunso Olugbemi</title>
+  <title>HW6 – Contact | Oluwafunso Olugbemi</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <!-- Copy the SAME style from index.html for consistent design -->
-  <style>
-    html { scroll-behavior: smooth; }
-    body { font-family: Arial, sans-serif; margin: 0; }
-    table.layout { width: 100%; border-collapse: collapse; }
-    table.layout td, table.layout th { border: none; vertical-align: top; }
-    .header { padding: 20px; background: #deeaf6; text-align: center; }
-    .header h1 { margin: 0 0 6px; }
-    .muted { color: #555; font-size: 0.95rem; }
-    .nav { width: 220px; background: #fce4d6; padding: 16px; }
-    .nav a { display: block; margin: 8px 0; text-decoration: none; color: #222; font-weight: 600; }
-    .nav a:hover { text-decoration: underline; }
-    .content { padding: 18px; max-width: 1000px; }
-    section { margin: 0 0 28px; padding-bottom: 8px; border-bottom: 1px solid #eee; }
-    section h2, section h3, section h4, section h5, section h6 { margin-top: 0; }
-    .back { display: inline-block; margin-top: 8px; }
-    figure { margin: 0; }
-    img { max-width: 100%; height: auto; }
-    table.data { border-collapse: collapse; margin-top: 10px; }
-    table.data th, table.data td { border: 1px solid #bbb; padding: 8px 10px; }
-    table.data th { background: #d9e1f2; text-align: left; }
-  </style>
+  <!-- Link to shared HW6 stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <a id="top"></a>
-  <table class="layout">
+
+  <!-- ===== GLOBAL LAYOUT TABLE (kept but with no presentational attributes) ===== -->
+  <table class="global-table">
     <tr>
-      <td colspan="2" class="header">
-        <h1>Oluwafunso Olugbemi</h1>
-        <div class="muted">
-          <i>Computer Science student and aspiring software engineer</i> —
-          <b>GPA:</b> 3.86 | <b>University:</b> UTSA
-        </div>
+      <td colspan="2">
+        <!-- HEADER -->
+        <header class="site-header">
+          <h1 class="site-title">Oluwafunso Olugbemi</h1>
+          <div class="muted">
+            <i>Computer Science student and aspiring software engineer</i> —
+            <b>GPA:</b> 3.86 | <b>University:</b> UTSA
+          </div>
+        </header>
+
+        <!-- TOP NAVIGATION (identical on every page) -->
+        <nav class="site-nav-wrap">
+          <div class="site-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+          </div>
+        </nav>
       </td>
     </tr>
 
     <tr>
-      <!-- NAV (same across pages) -->
-      <td class="nav">
-        <strong>Navigation</strong>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+      <td colspan="2">
+        <!-- PAGE CONTENT -->
+        <main class="page-content">
+          <section id="contact">
+            <h2>Contact</h2>
+            <p>
+              Email:
+              <a href="mailto:Oluwafunso.olugbemi@my.utsa.edu">
+                Oluwafunso.olugbemi@my.utsa.edu
+              </a><br>
+              Phone: (346) 245-2059<br>
+              LinkedIn:
+              <a href="https://www.linkedin.com/in/oolugbemi" target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/oolugbemi
+              </a>
+            </p>
+            <a class="back" href="#top">Back to Top ↑</a>
+          </section>
+        </main>
       </td>
+    </tr>
 
-      <!-- CONTENT -->
-      <td class="content">
-        <section id="contact">
-          <h2>Contact</h2>
-          <p>
-            Email: <a href="mailto:Oluwafunso.olugbemi@my.utsa.edu">Oluwafunso.olugbemi@my.utsa.edu</a><br>
-            Phone: (346) 245-2059<br>
-            LinkedIn: <a href="https://www.linkedin.com/in/oolugbemi" target="_blank" rel="noopener noreferrer">linkedin.com/in/oolugbemi</a>
-          </p>
-          <a class="back" href="#top">Back to Top ↑</a>
-        </section>
+    <tr>
+      <td colspan="2">
+        <footer class="site-footer">
+          &copy; 2025 Oluwafunso Olugbemi. All rights reserved.
+        </footer>
       </td>
     </tr>
   </table>
